@@ -20,7 +20,7 @@ catalogs:
     yaml: ^2.9.1
   lint:
     '@antfu/eslint-config': ^9.5.1
-    '@eslint/markdown': ^8.0.3
+    '@eslint/markdown': ^9.0.0
     eslint: 10.12.0
     eslint-factory: ^0.1.2
     eslint-plugin-format: ^2.0.1
